@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #F1F7E9;
+}
+
+h1 {
+    font-size: 64px;
+    color: #1B3022;
+    text-align: center;
+    margin: 0;
+}
+
+.game-subtitle {
+    text-align: center;
+    margin: 0;
+    font-size: 32px;
+    color: #1B3022;
+}
+
+.pol-s {
+    position: relative;
+    display: inline-block;
+}
+
+.kreska {
+    position: absolute;
+    top: -0.2em;
+    left: 0.2em;
+    font-size: 0.8em;
+}
+
+.main-container {
+    position: relative;
+    display: inline-block;
+}
+
+.main-image {
+    display: block;
+    height: 768px;
+    width: 768px;
+    image-rendering: pixelated;
+}
+
+form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 20px;
+}
+
+.error {
+    font-size: 20px;
+    position: absolute;
+    top: 250px;
+    color: #E63946;
+    font-weight: bold;
+    text-align: center;
+}
+
+label {
+    font-size: 24px;
+    color: #1B3022;
+}
+
+input[type="text"]{
+    height: 24px;
+    border: 2px solid #072C16;
+    background-color: #F1F7E9;
+    font-family: "Silkscreen";
+    font-size: 20px;
+    color: #59B137;
+    width: 250px;
+}
+
+input[type="text"]:focus{
+    background-color: #072C16;
+    color: #F1F7E9;
+}
+
+input[type="submit"]{
+    background-color: #E63946;
+    border: 2px solid #F1F7E9;
+    color: #F1F7E9;
+    font-family: "Silkscreen";
+    font-weight: bold;
+    font-size: 24px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    cursor: pointer;
+    background-color: #F1F7E9;
+    color: #E63946;
+}
+
+input[type="submit"]:active {
+    opacity: 0.7;
+}
+
+.player-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-direction: column;
+    margin: 24px 0 24px 0;
+}
+
+.submit-container {
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
